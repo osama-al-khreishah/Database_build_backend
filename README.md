@@ -164,11 +164,8 @@ The application uses environment variables for configuration:
 
 # Setup and installation
 
-``` 
-git clone --branch team-c --single-branch https://github.com/netixscyber-dev/TeachMeAI.git
 ```
-```
-cd TeachMeAI/team-c/data/1.1.1-Basic-Database-Setup/src
+cd DB
 ```
 ```
 python3 -m venv venv
@@ -236,3 +233,9 @@ psql -U myuser -d your_db_name -h localhost
 ```
 \dt
 ```
+## Author
+**ENG. Osama Mohammad Al-Khreishah**
+
+ *BSc. in Intelligent Systems Engineering*
+
+ osamakhreishah@gmail.com
